@@ -1,0 +1,104 @@
+/* --- GLOBAL VARIABLES & BASE STYLES --- */
+:root {
+    --brand-color: #2563eb;
+    --dark-bg: #0f172a;
+    --sidebar-bg: #2c3e50;
+    --body-bg: #f4f7f6;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--body-bg); /* Defaulting to Dashboard bg for consistency */
+    color: #1e293b;
+    margin: 0;
+}
+
+/* --- LANDING PAGE (INDEX) STYLES --- */
+
+/* Formal Dark Navbar */
+.navbar {
+    background-color: var(--dark-bg);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+/* Hero Section Styling */
+.hero-section {
+    padding: 160px 0;
+    background: radial-gradient(circle at top right, #f8fafc, #ffffff);
+}
+
+.cta-button {
+    background-color: var(--brand-color);
+    border: none;
+    padding: 14px 32px;
+    font-weight: 600;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.feature-tag {
+    background-color: #e2e8f0;
+    color: #475569;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* --- DASHBOARD STYLES --- */
+
+.sidebar { 
+    background: var(--sidebar-bg); 
+    color: white; 
+    min-height: 100vh; 
+    padding: 20px; 
+    position: fixed; 
+    width: 220px; 
+}
+
+.main-area { 
+    margin-left: 240px; 
+    padding: 40px; 
+}
+
+.task-card { 
+    background: white; 
+    padding: 15px; 
+    border-radius: 10px; 
+    margin-bottom: 15px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    border-left: 5px solid var(--sidebar-bg); 
+    transition: 0.3s; 
+}
+
+.task-card.completed { 
+    opacity: 0.6; 
+    background: #e8eceb; 
+    border-left-color: #bdc3c7; 
+}
+
+.task-card.completed .fw-bold { 
+    text-decoration: line-through; 
+}
+
+.time-badge { 
+    font-size: 0.85rem; 
+    color: #636e72; 
+}
+
+/* Shared Components */
+.toast-container { 
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px; 
+    z-index: 1100; 
+}
